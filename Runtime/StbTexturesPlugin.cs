@@ -23,12 +23,7 @@ public sealed class StbTexturesPlugin : IPlugin
     {
         Logger.Info("StbTexturesPlugin: Initialising StbImageSharp backend...");
 
-        if (!app.World.TryGetResource<TextureDecoderRegistry>(out var registry))
-        {
-            registry = new TextureDecoderRegistry();
-            app.World.InsertResource(registry);
-            Logger.Warn("StbTexturesPlugin: TextureDecoderRegistry was missing - did you forget TexturesPlugin? Created one implicitly.");
-        }
+        var registry = app.World.Resource<TextureDecoderRegistry>();
 
         var decoder = new StbTextureDecoder();
         registry.RegisterDecoder(decoder);
