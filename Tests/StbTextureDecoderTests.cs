@@ -13,7 +13,7 @@ namespace Engine.Tests.Textures.Stb;
 public class StbTextureDecoderTests
 {
     /// <summary>
-    /// Builds a 2x2 24-bpp BMP with four solid colours. BMP is a format
+    /// Builds a 2x2 24-bpp BMP with four solid colors. BMP is a format
     /// <see cref="StbTextureDecoder"/> registers (and StbImageSharp ships with), and
     /// the binary headers are simple enough to author in a few lines without a
     /// third-party encoder.
